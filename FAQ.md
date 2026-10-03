@@ -2,7 +2,7 @@
 
 ### "Isn't this just Notion with extra steps?"
 
-No — and we'd rather you ask this up front than assume it. Notion and ClickUp have both shipped agentic AI layers on top of their workspaces. Pretending otherwise would be dishonest and, frankly, a weaker pitch than the honest one:
+No ,and we'd rather you ask this up front than assume it. Notion and ClickUp have both shipped agentic AI layers on top of their workspaces. Pretending otherwise would be dishonest and, frankly, a weaker pitch than the honest one:
 
 **Synk isn't claiming to out-feature billion-dollar products. It's a from-scratch, understood-end-to-end implementation of the same architectural pattern the industry is converging on** — a workspace where an AI agent has real tool-calling access to the same data a human touches, not a chat window bolted onto a static app. The value isn't "nobody's built this." The value is that every line of the agent loop, from tool schema to execution to reply, was built and is explainable by the people who built it — not an opaque third-party integration.
 
@@ -16,7 +16,7 @@ Because the core loop — send message + tool schema, get a tool call back, exec
 
 ### "What happens if the agent picks the wrong tool?"
 
-That's treated as a measurable failure mode, not an edge case to shrug at. The agent module ships with a fixed test suite — prompts with expected tool + parameters — run against the live model so tool-call accuracy is a tracked number, not a vibe.
+That's treated as a measurable failure mode, not an edge case to shrug at. The agent module ships with a fixed test suite — prompts with expected tool + parameters run against the live model so tool-call accuracy is a tracked number, not a vibe.
 
 ### "What's explicitly out of scope?"
 
